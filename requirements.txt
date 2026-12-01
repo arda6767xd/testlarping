@@ -1,0 +1,7 @@
+# Luraph 15.2 Deobfuscator — Requirements
+# All core modules use Python standard library only.
+# No pip install required for base functionality.
+#
+# Optional — only needed if you extend with Lua execution:
+# lupa>=2.0          # Python-Lua bridge (for live VM testing)
+# luaparser>=3.1.0   # AST-level Lua source analysis
